@@ -1,97 +1,83 @@
-# 👋 Hi, I'm @Amannotop
+<div align="center">
 
-### 🚀 AI & Full-Stack Developer | Building Intelligent & Scalable Solutions
+# Amannotop
+
+### AI & Full-Stack Developer
+
+<br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=48BB78&center=true&vCenter=true&width=435&lines=Building+intelligent+systems;Full-stack+developer;Python+%7C+TypeScript+%7C+Node.js)](https://github.com/Amannotop)
+
+<br/>
+
+<div align="center">
+  <img src="https://komarev.com/gh/img1/Amannotop/Amannotop.svg" alt="Amannotop" />
+</div>
+
+<br/>
 
 ---
 
-## 🌟 About Me
+## What I Build
 
-💡 Passionate about **AI, Web Development, and E-Commerce Solutions**\
-⚡ Currently building a **production-grade local AI IDE** with agent orchestration\
-🔭 Always exploring new technologies and open-source contributions
+I create **AI-powered tools** and **modern web experiences**. From intelligent local IDEs to secure e-commerce platforms — I focus on clean architecture and production-ready code.
 
----
+<br/>
 
-## 📊 GitHub Stats
+## Featured Work
+
+| Project | Description |
+|:--------|:------------|
+| [**ai-ide**](https://github.com/Amannotop/ai-ide) | Production-grade local AI IDE with agent orchestration, streaming chat, and workspace management |
+| [**novaCart**](https://github.com/Amannotop/aman-ecommerce-website) | Modern TypeScript e-commerce platform with full storefront capabilities |
+| [**ecommerce-store-security**](https://github.com/Amannotop/ecommerce-store-security) | Enterprise-grade security layer for e-commerce applications |
+
+<br/>
+
+## Tech Ecosystem
 
 <div align="center">
 
-![Amannotop's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amannotop&show_icons=true&theme=radical&count_private=true&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amannotop&layout=compact&theme=radical&size_weight=1.5&count_weight=1.2)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Amannotop&theme=radical)
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
+<code><img height="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
 
 </div>
 
----
+<br/>
 
-## ⭐ Featured Projects
+## Stats Overview
 
 <div align="center">
 
-| Project | Description | Tech Stack |
-|---------|------------|------------|
-| [**ai-ide**](https://github.com/Amannotop/ai-ide) | Production-grade local AI IDE with agent orchestration, streaming chat, and workspace management | 🤖 Python |
-| [**aman-ecommerce-website**](https://github.com/Amannotop/aman-ecommerce-website) | Modern e-commerce platform — NovaCart | ⚡ TypeScript |
-| [**ecommerce-store-security**](https://github.com/Amannotop/ecommerce-store-security) | E-commerce store with professional security features | 🔒 TypeScript |
+| | |
+|:---:|:---:|
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Amannotop&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amannotop&layout=compact&theme=dark&hide_border=true&size_weight=1.3&count_weight=1) |
 
 </div>
 
----
+<br/>
 
-## 🛠️ Tech Stack & Tools
+## Connect
 
 <div align="center">
 
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/python.png" alt="Python"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/typescript.png" alt="TypeScript"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/react.png" alt="React"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/nodejs.png" alt="Node.js"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/javascript.png" alt="JavaScript"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/html.png" alt="HTML"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4a5e655ede5f5f46380b70278949/topics/css.png" alt="CSS"></code>
+<a href="https://github.com/Amannotop">
+  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
 
 </div>
 
----
+<br/>
 
-## 🔗 Connect With Me
+---
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=github)](https://github.com/Amannotop)
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](mailto:youremail@example.com)
-
+  <sub><b>Building things that matter, one commit at a time.</b></sub>
 </div>
-
----
-
-## 💬 Motto
-
-<div align="center">
-
-> *"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-</div>
-
----
-
-## 🌐 Languages
-
-<div align="center">
-
-🇬🇧 English — Primary
-
-</div>
-
----
-
-> ⚡ **Currently Learning:** Advanced AI Agent Frameworks, Cloud Architecture & DevOps
-
-<div align="right">
-
-**[⬆ Back to Top](#-hi-im-amannotop)**
 
 </div>
